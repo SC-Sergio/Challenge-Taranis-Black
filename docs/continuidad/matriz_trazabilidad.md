@@ -11,7 +11,7 @@ Estados: PENDIENTE · EN PROGRESO · VALIDADO · BLOQUEADO · NO APLICA. Un requ
 | R0-2.2 | Plantilla R4 | Métricas: ROI, horas ahorradas, metas de adopción | Obligatorio | ROI, plan de métricas, Excel | EV-003, EV-004 | VALIDADO | Excel recalculado por motor independiente |
 | R0-2.3 | Plantilla R4 | Plan de gestión del cambio | Obligatorio | Plan ADKAR 30-60-90 | EV-004 | VALIDADO | Revisión de contenido |
 | R0-3.1 | Plantilla R4 / Guía 2.1 | Política de IA responsable (permitido/prohibido) | Obligatorio | Política | EV-005 | VALIDADO | 26 secciones; ejemplos ChatGPT/Claude/Gemini |
-| R0-3.2 | Plantilla R4 | Riesgos de sesgo y protección de datos del país | Obligatorio | Política, matriz de riesgos | EV-005, EV-006 | VALIDADO | Normativa verificada (FUENTES.md); Ley 21.855 en fuentes secundarias |
+| R0-3.2 | Plantilla R4 | Riesgos de sesgo y protección de datos del país | Obligatorio | Política, matriz de riesgos | EV-005, EV-006 | VALIDADO | Normativa verificada en texto oficial (BCN, Planalto) el 28-11-2026 |
 | R0-3.3 | Plantilla R4 | Comité y frecuencia de auditoría | Obligatorio | Política | EV-005 | VALIDADO | Comité de 8; auditoría semestral |
 | R0-PAG | Plantilla R4 | Hasta 2 páginas por etapa de Ruta 0 | Obligatorio | Informe | PDF de respaldo | VALIDADO | Etapas 1–3 ocupan < 2 páginas cada una en el PDF |
 | R4-1.1 | Plantilla R4 / Guía 2.2 | Matriz SIPOC | Obligatorio | SIPOC | EV-007 | VALIDADO | Tabla nativa en el informe |
@@ -22,11 +22,11 @@ Estados: PENDIENTE · EN PROGRESO · VALIDADO · BLOQUEADO · NO APLICA. Un requ
 | R4-2.2 | Plantilla R4 | Panel o informe generado | Opcional | Dashboard | EV-013, EV-014 | VALIDADO | 7 vistas; pruebas y capturas reales |
 | R4-2.3 | Plantilla R4 | Anomalías identificadas | Opcional | Anomalías | EV-011 | VALIDADO | Criterios y pruebas de materialidad |
 | R4-2.4 | Plantilla R4 | Proyección próximo trimestre en USD con supuestos | Opcional | Proyección | EV-012 | VALIDADO | Segunda implementación coincide |
-| EV-1 | Guía 2.3 / Plantilla | Anexo de evidencias con enlaces accesibles | Obligatorio | Índice de evidencias | evidencias/ | EN PROGRESO | Requiere enlaces públicos verificados tras publicar en GitHub |
-| ENT-1 | Guía pasos 1–3 | Copia propia en Google Docs con nombre recomendado | Obligatorio | Informe Google Docs | — | PENDIENTE | Requiere sesión de Google del estudiante |
-| ENT-2 | Guía paso 3 | Acceso "Cualquier persona con el enlace" como Lector, probado sin sesión | Obligatorio | Informe Google Docs | — | PENDIENTE | Verificación sin autenticación |
-| ENT-3 | Plantilla | Correo electrónico del estudiante | Obligatorio | Informe | — | PENDIENTE | Debe confirmarlo el estudiante |
+| EV-1 | Guía 2.3 / Plantilla | Anexo de evidencias con enlaces accesibles | Obligatorio | Índice de evidencias | evidencias/ | VALIDADO | 29 URL únicas / 41 hipervínculos HTTP 200 sin sesión (28-11-2026) |
+| ENT-1 | Guía pasos 1–3 | Copia propia en Google Docs con nombre recomendado | Obligatorio | Informe Google Docs | URL privada (private/entrega) | VALIDADO | Documento nativo; conversión revisada (14 págs., 5 imágenes, 41 enlaces) |
+| ENT-2 | Guía paso 3 | Acceso "Cualquier persona con el enlace" como Lector, probado sin sesión | Obligatorio | Informe Google Docs | — | VALIDADO | Abierto sin cookies: modo lector, sin edición |
+| ENT-3 | Plantilla | Correo electrónico del estudiante | Obligatorio | Informe | — | VALIDADO | Confirmado por el estudiante (28-11-2026) |
 | ENT-4 | Guía paso 4 | Envío en Alura | Obligatorio | — | — | NO APLICA (lo hace el estudiante) | — |
 | VID | Plantilla | Video de demostración (≤ 5 min) | Opcional | — | — | NO APLICA (no elaborado) | — |
-| QA | Misión | Pruebas automatizadas e informe QA | Complementario | tests/, informe QA | EV-016 | VALIDADO | Ejecución real de pytest |
-| GH | Misión | Repositorio actualizado sin material privado | Complementario | GitHub | test_artifacts | EN PROGRESO | Pruebas de privacidad + push |
+| QA | Misión | Pruebas automatizadas, informe QA y auditoría final | Complementario | tests/, informe QA, auditoria_final.md | EV-016 | VALIDADO | 97/97 pytest; auditoría independiente con hallazgos corregidos |
+| GH | Misión | Repositorio actualizado sin material privado | Complementario | GitHub | test_artifacts | VALIDADO (con salvedad) | Árbol actual limpio; materiales del curso aún en el historial (commit 85ab806), saneamiento pendiente de autorización |

@@ -1,12 +1,12 @@
 # Informe de control de calidad (QA)
 
-> Generado por `scripts/build_qa_report.py` el 2026-11-27 23:36 a partir de una ejecución real de `pytest` (resultado crudo: [resultados_pytest.xml](resultados_pytest.xml)).
+> Generado por `scripts/build_qa_report.py` el 2026-11-28 04:48 a partir de una ejecución real de `pytest` (resultado crudo: [resultados_pytest.xml](resultados_pytest.xml)).
 
 ## Resumen
 | Métrica | Valor |
 |---|---|
-| Pruebas ejecutadas | 96 |
-| Aprobadas | 96 |
+| Pruebas ejecutadas | 97 |
+| Aprobadas | 97 |
 | Fallidas / con error | 0 / 0 |
 | Omitidas | 0 |
 | Entorno | Windows 11, Python 3.12.10 |
@@ -16,7 +16,7 @@
 |---|---|---|---|---|
 | Artefactos, referencias y privacidad | Figuras y datos procesados existen, enlaces internos válidos, sin materiales privados, secretos ni correos personales | 36 | 0 | 0 |
 | Dashboard (streamlit.testing) | Las 7 vistas sin excepciones, KPIs, filtros, simuladores que recalculan, costos cero sin error | 13 | 0 | 0 |
-| Lectura, esquema y cálculos financieros | Lectura del Excel, errores de esquema, parsing de unidades, cifras de referencia, 205 controles, márgenes, puente EBITDA, anomalías, proyección con segunda implementación | 34 | 0 | 0 |
+| Lectura, esquema y cálculos financieros | Lectura del Excel, errores de esquema, parsing de unidades, cifras de referencia, 205 controles, márgenes, puente EBITDA, anomalías, proyección con segunda implementación | 35 | 0 | 0 |
 | Modelo de ROI y priorización | Fórmulas de ROI, margen de contribución, prorrateo, división por cero, capacidad fuera del ROI, sin doble conteo, pesos y orden | 11 | 0 | 0 |
 | Hoja Excel con fórmulas | Recalculo con motor independiente (formulas) y comparación con Python | 2 | 0 | 0 |
 

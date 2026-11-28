@@ -12,7 +12,7 @@ Porque el problema financiero más grande del kit está en Finanzas y Operacione
 | Caso | En una frase | Tipo de IA |
 |---|---|---|
 | IA-1 | Leer la propuesta en PDF, validarla con reglas y preparar el expediente de crédito para que una persona apruebe según una matriz de alzada | Generativa + OCR (+ reglas, que no son IA) |
-| IA-2 | Conciliar automáticamente lo que coincide y alertar lo atípico para cerrar el mes más rápido | Predictiva (anomalías) + reglas + generativa para explicar |
+| IA-2 | Conciliar automáticamente lo que coincide y alertar lo atípico para cerrar el mes más rápido | Reglas en la fase 1 (no es IA); aprendizaje no supervisado de anomalías en la fase 2 + generativa para explicar |
 | IA-3 | Ayudar al vendedor a registrar el CRM y a enviar propuestas completas, siempre revisadas por él | Generativa |
 
 ## 4. ¿Cómo se priorizaron?
@@ -54,7 +54,7 @@ Ojo: los datos son descriptivos; se presentan como causas probables, no demostra
 Aplicación Streamlit con 7 vistas que lee `data/processed`. Calcula en el momento (Python) las proyecciones y el ROI cuando se cambian los supuestos. No usa IA en tiempo real ni necesita claves API. Se ejecuta con `run_dashboard.bat`.
 
 ## 12. ¿Cómo se hicieron las proyecciones?
-Desde el T4 real: base = crecimiento promedio trimestral observado por canal (B2B 5,3 %, D2C 12,0 %) con las proporciones de costo de T4; conservador = B2B −3 % y D2C +3 %; optimista = base + recuperar 25 % de la brecha operativa. No se usan modelos estadísticos porque 4 trimestres son muy pocos.
+Desde el T4 real: base = crecimiento promedio trimestral observado por canal (B2B 5,3 %, D2C 12,0 %) con las proporciones de costo de T4 (incluido el CMV, 43,5 % de los ingresos brutos); conservador = B2B −3 % y D2C +3 %; optimista = base + recuperar 25 % de la brecha operativa. Resultado de EBITDA: conservador USD 0,98 M, base USD 1,16 M, optimista USD 1,51 M (T4 real: USD 1,00 M). No se usan modelos estadísticos porque 4 trimestres son muy pocos.
 
 ## 13. Limitaciones
 Un solo año de datos agregados, sin detalle por pedido ni cliente; supuestos de costos y capturas no validados; normativa citada como propuesta académica.
@@ -81,3 +81,8 @@ Aprobación de crédito, resolución de excepciones y emisión de facturas (IA-1
 10. **¿Por qué IA-3 tiene ROI monetario −100 %?** Porque su beneficio es capacidad y calidad de propuestas; el aumento de ventas no se puede estimar con el kit y no quise inventarlo.
 11. **¿Cómo evitas el sesgo en crédito?** Solo variables financieras objetivas, prohibición de datos sensibles y sus aproximaciones, revisión humana y auditoría semestral.
 12. **¿Qué diferencia hay entre los dos "5 días"?** Uno es el ciclo pedido–despacho (> 5 días hábiles; meta 24 h) y otro el retraso del cierre contable (7 días vs 2).
+13. **¿Por qué el escenario conservador queda por debajo del T4?** Porque mantiene todas las proporciones de costo de T4 (también el CMV) y supone menos ventas B2B. En la auditoría final se corrigió una versión anterior que usaba el CMV promedio del año y daba un conservador mayor que el T4 real.
+14. **¿Cómo puede IA-2 tener ROI del año 1 negativo y recuperarse en menos de 12 meses?** El ROI del año 1 incluye la rampa de adopción; la recuperación se calcula con el flujo mensual a adopción plena. Son dos medidas distintas y el informe lo aclara.
+15. **¿Todos los costos empeoran cada trimestre?** No todos. Fletes, reentregas, provisión PDD, cancelaciones y gastos administrativos empeoran en cada trimestre en USD y frente al presupuesto; gastos comerciales, marketing y mano de obra se mantienen cerca del presupuesto.
+16. **¿Usaste claude.ai o Live Artifacts, como sugiere el kit?** No. Se usó Claude Code; el panel equivalente es la app Streamlit del repositorio, y así se declara en el informe.
+17. **¿Está verificada la postergación de la Ley 21.719?** Sí: el texto oficial de la Ley 21.855 en la BCN (D.O. 23-11-2026) fija su entrada en vigencia el 15-10-2027. La política es una propuesta académica, no una certificación de cumplimiento.

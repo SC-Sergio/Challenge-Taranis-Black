@@ -15,8 +15,8 @@ El estudiante entregó a Claude Code un prompt de misión de 26 secciones que de
 
 El texto completo no se publica porque contiene datos personales del estudiante.
 
-## Prompts operativos (ejecutados en la sesión de Claude Code)
-Cada prompt se tradujo en código revisable; la "salida" es el archivo indicado, verificable con `pytest`.
+## Instrucciones operativas (desglose del prompt maestro en la sesión de Claude Code)
+Los textos P1–P7 son una **reformulación fiel** de cómo se desglosó el prompt maestro en tareas; no son textos literales tecleados por el estudiante. Cada instrucción se tradujo en código revisable; la "salida" es el archivo indicado, verificable con `pytest`.
 
 | # | Etapa | Prompt | Entrada | Salida verificable |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@ Cada prompt se tradujo en código revisable; la "salida" es el archivo indicado,
 | P5 | Interpretación | "Explica las anomalías para una directora ejecutiva, distinguiendo hechos observados, estimaciones del kit e hipótesis. No afirmes causalidad con evidencia descriptiva." | Anomalías | `informe_financiero.md`, resumen ejecutivo |
 | P6 | Proyección | "Con solo 4 trimestres, no entrenes modelos de series temporales. Proyecta el próximo trimestre en USD con escenarios conservador, base y optimista a partir del T4 real y supuestos explícitos (crecimiento por canal, proporciones de costo, recuperación operativa). Agrega sensibilidad, riesgos y limitaciones." | Datos procesados | `projection.csv`, `sensitivity.csv`, `proyeccion.md` |
 | P7 | Recomendaciones y ROI | "Construye un ROI por iniciativa en tres escenarios. Asigna cada bolsa de pérdida del kit a una sola iniciativa, convierte ventas perdidas con un margen de contribución, separa capacidad liberada de ahorro de caja y marca todo valor ajeno al kit como supuesto." | Hoja 3 + salarios agregados | `roi.csv`, `Modelo_ROI_Taranis_Black.xlsx` |
-| P8 | Auditoría independiente | Prompt de revisión entregado a un subagente de Claude sin el contexto de la sesión (ver `docs/qa/informe_qa.md`, sección Auditoría final). | Repositorio + informe | Hallazgos y correcciones registrados en el informe QA |
+| P8 | Auditoría independiente | Prompt de revisión en modo solo lectura entregado a un subagente de Claude Code: contrastar el informe con la plantilla y la guía oficiales, recalcular cifras clave contra el Excel, revisar referencias legales y enlaces, y clasificar hallazgos por severidad. | Repositorio + informe + materiales oficiales | `docs/qa/auditoria_final.md` (27 puntos revisados; correcciones aplicadas) |
 
 ### Ejemplo de entrada y salida (P2)
 - **Entrada:** fila 21 del Excel (EBITDA) T3: presupuesto 2.601.000; real 1.155.000; variación −0,5559.
@@ -46,6 +46,8 @@ Cada prompt se tradujo en código revisable; la "salida" es el archivo indicado,
 | 4 | Las fuentes secundarias indicaban que la Ley 21.719 regía desde el 1-12-2026. | Se verificó la Ley 21.855 (publicada el 23-11-2026), que posterga la vigencia al 15-10-2027; la política se ajustó. |
 | 5 | Primera versión del informe: tablas anidadas más anchas que la columna de contenido y resumen ejecutivo de más de 15 líneas. | Se ajustaron anchos de columna y se reescribió el resumen en 14 líneas. |
 | 6 | Las etiquetas de la matriz Esfuerzo × Impacto se superponían. | Se acortaron y reubicaron. |
+| 7 | Auditoría final: con el CMV al promedio anual, el escenario "conservador" proyectaba un EBITDA mayor que el T4 real. | El CMV de la proyección usa la proporción real de T4; nueva prueba lo verifica. |
+| 8 | Auditoría final: la Ley 21.855 estaba confirmada solo con fuentes secundarias. | Se leyó el texto oficial en BCN (LeyChile, idNorma 1230520); confirma la postergación al 15-10-2027. |
 
 ## Prompts reutilizables para claude.ai (plantillas, no ejecutadas por separado)
 Para quien quiera repetir el análisis cargando el Excel en claude.ai:

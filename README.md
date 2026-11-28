@@ -70,7 +70,9 @@ Regenerar todo (requiere el kit oficial en `private/source/kit`, no incluido):
 ```powershell
 .venv\Scripts\python -m pytest
 ```
-Cubren lectura y esquema del Excel, 205 controles de recálculo, variaciones, márgenes, división por cero, anomalías, proyección (con una segunda implementación independiente), ROI, la hoja Excel (recalculada con un motor de fórmulas independiente), las 7 vistas del dashboard y sus filtros y simuladores, la existencia de artefactos, enlaces internos y la ausencia de secretos o materiales privados. Las pruebas que necesitan el kit privado se omiten automáticamente si no está disponible. Resultados: [informe QA](docs/qa/informe_qa.md).
+Cubren lectura y esquema del Excel, 205 controles de recálculo, variaciones, márgenes, división por cero, anomalías, proyección (con una segunda implementación independiente), ROI, la hoja Excel (recalculada con un motor de fórmulas independiente), las 7 vistas del dashboard y sus filtros y simuladores, la existencia de artefactos, enlaces internos y la ausencia de secretos o materiales privados. Las pruebas que necesitan el kit privado se omiten automáticamente si no está disponible. Resultados: [informe QA](docs/qa/informe_qa.md) (97/97 aprobadas) y [auditoría final independiente](docs/qa/auditoria_final.md).
+
+**Estado de la entrega:** el informe académico fue creado en Google Docs, compartido como lector y verificado sin sesión (28-11-2026). Su enlace no se publica en este repositorio.
 
 ## Tecnologías
 Python 3.12 · pandas · openpyxl · matplotlib · Plotly · Streamlit · pytest · python-docx · formulas · Playwright (capturas con Microsoft Edge) · Git/GitHub.

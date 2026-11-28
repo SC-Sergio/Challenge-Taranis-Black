@@ -1,5 +1,5 @@
 # Plan de gestión del cambio 30-60-90 días (Ruta 0 · Etapa 2)
-> Empresa ficticia (kit simulado del Challenge ONE AI for Business G11). Documento generado por `scripts/build_docs.py` el 2026-11-27.
+> Empresa ficticia (kit simulado del Challenge ONE AI for Business G11). Documento generado por `scripts/build_docs.py` el 2026-11-28.
 
 
 **Metodología:** Modelo ADKAR de Prosci (Awareness, Desire, Knowledge, Ability, Reinforcement), descrito por Jeffrey Hiatt en 'ADKAR: A Model for Change in Business, Government and our Community' (Prosci, 2006). Se eligió ADKAR porque el principal riesgo es individual (asistentes financieros, aprobadores y vendedores que deben cambiar su forma de trabajar) y el modelo permite diagnosticar en qué etapa se traba cada grupo.

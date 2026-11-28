@@ -1,5 +1,5 @@
 # Anomalías financieras y calidad de datos
-> Empresa ficticia (kit simulado del Challenge ONE AI for Business G11). Documento generado por `scripts/build_docs.py` el 2026-11-27.
+> Empresa ficticia (kit simulado del Challenge ONE AI for Business G11). Documento generado por `scripts/build_docs.py` el 2026-11-28.
 
 
 ## Criterios de materialidad

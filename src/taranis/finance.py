@@ -305,7 +305,7 @@ class ProjectionAssumptions:
     crec_d2c: float
     tasa_impuestos_ventas: float = 0.17          # observado: 17,0 % de ingresos brutos en los 4 trimestres
     cancelaciones_pct: float | None = None       # % de ingresos brutos; None => T4 real
-    cmv_pct: float | None = None                 # (MP + MO) / ingresos brutos; None => promedio anual real
+    cmv_pct: float | None = None                 # (MP + MO) / ingresos brutos; None => proporción real de T4
     comercial_pct: float | None = None           # % de ingresos brutos; None => T4 real
     fletes_pct: float | None = None
     reentregas_pct: float | None = None
@@ -320,6 +320,15 @@ def _t4_ratio(fd: FinanceData, key: str, kind: str = "real") -> float:
     return -fd.pl.loc[key, f"T4_{kind}"] / fd.pl.loc["ing_bruto", f"T4_{kind}"]
 
 
+def _cmv_t4_ratio(fd: FinanceData) -> float:
+    """CMV (materia prima + mano de obra) / ingresos brutos en T4 real.
+
+    Todos los escenarios parten del último trimestre observado, igual que las demás líneas
+    operativas; con el promedio anual el escenario conservador superaba al T4 real (auditoría A20).
+    """
+    return _t4_ratio(fd, "cmv_mp") + _t4_ratio(fd, "cmv_mo")
+
+
 def default_scenarios(fd: FinanceData) -> list[ProjectionAssumptions]:
     g_b2b = qoq_growth(fd, "ing_b2b")
     g_d2c = qoq_growth(fd, "ing_d2c")
@@ -331,12 +340,13 @@ def default_scenarios(fd: FinanceData) -> list[ProjectionAssumptions]:
             notas=["B2B cae 3 % vs T4 (continúa la desviación negativa de T3–T4 y las cancelaciones).",
                    "D2C crece 3 % (por debajo del mínimo trimestral observado, 9,9 %).",
                    "Las líneas operativas deterioradas (fletes, reentregas, cancelaciones, provisiones) se mantienen en su proporción de T4.",
-                   "Gastos administrativos y de marketing se mantienen en el monto de T4."]),
+                   "Gastos administrativos y de marketing se mantienen en el monto de T4.",
+                   "CMV en la proporción real de T4 sobre ingresos brutos."]),
         ProjectionAssumptions(
             "Base", crec_b2b=round(mean_b2b, 4), crec_d2c=round(mean_d2c, 4), recuperacion_operativa=0.0,
-            notas=[f"B2B crece {mean_b2b:.1%} y D2C {mean_d2c:.1%}: promedio del crecimiento trimestral real T1→T4.",
+            notas=[f"B2B crece {mean_b2b * 100:.1f} % y D2C {mean_d2c * 100:.1f} %".replace(".", ",") + ": promedio del crecimiento trimestral real T1→T4.",
                    "Las proporciones operativas de T4 se mantienen: no se supone ningún beneficio de iniciativas de IA en el trimestre.",
-                   "CMV en la proporción promedio anual real sobre ingresos brutos."]),
+                   "CMV en la proporción real de T4 sobre ingresos brutos."]),
         ProjectionAssumptions(
             "Optimista", crec_b2b=round(mean_b2b, 4), crec_d2c=round(mean_d2c, 4), recuperacion_operativa=0.25,
             notas=["Mismo crecimiento que el escenario base.",
@@ -361,7 +371,7 @@ def project_next_quarter(fd: FinanceData, a: ProjectionAssumptions) -> dict:
     taxes = gross * a.tasa_impuestos_ventas
     canc = gross * op_ratio("cancelaciones", a.cancelaciones_pct)
     net = gross - taxes - canc
-    cmv_ratio = a.cmv_pct if a.cmv_pct is not None else -(pl.loc["cmv_mp", "anual_real"] + pl.loc["cmv_mo", "anual_real"]) / pl.loc["ing_bruto", "anual_real"]
+    cmv_ratio = a.cmv_pct if a.cmv_pct is not None else _cmv_t4_ratio(fd)
     cmv = gross * cmv_ratio
     gross_profit = net - cmv
     comercial = gross * (a.comercial_pct if a.comercial_pct is not None else _t4_ratio(fd, "gx_comercial"))
@@ -409,7 +419,7 @@ def sensitivity(fd: FinanceData, base: ProjectionAssumptions | None = None) -> p
             cur = kw[attr]
             if cur is None:
                 if attr == "cmv_pct":
-                    cur = -(fd.pl.loc["cmv_mp", "anual_real"] + fd.pl.loc["cmv_mo", "anual_real"]) / fd.pl.loc["ing_bruto", "anual_real"]
+                    cur = _cmv_t4_ratio(fd)
                 else:
                     cur = _t4_ratio(fd, {"fletes_pct": "gx_fletes", "pdd_pct": "gx_pdd"}[attr])
             kw[attr] = cur + sign * delta

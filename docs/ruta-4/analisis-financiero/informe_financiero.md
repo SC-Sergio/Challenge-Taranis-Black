@@ -1,5 +1,5 @@
 # Análisis financiero — presupuesto vs real
-> Empresa ficticia (kit simulado del Challenge ONE AI for Business G11). Documento generado por `scripts/build_docs.py` el 2026-11-27.
+> Empresa ficticia (kit simulado del Challenge ONE AI for Business G11). Documento generado por `scripts/build_docs.py` el 2026-11-28.
 
 
 **Fuente:** `05_Finanzas_Presupuesto_vs_Real.xlsx` (3 hojas). **Verificación:** 205 de 205 controles recalculados coinciden con el Excel (subtotales, totales anuales, variaciones %, tasa implícita de IR/CSLL del 34 % y variaciones por producto). El archivo no contiene fórmulas: todos los valores son fijos.

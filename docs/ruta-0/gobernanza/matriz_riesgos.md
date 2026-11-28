@@ -1,5 +1,5 @@
 # Matriz de riesgos de IA (Ruta 0 · Etapa 3)
-> Empresa ficticia (kit simulado del Challenge ONE AI for Business G11). Documento generado por `scripts/build_docs.py` el 2026-11-27.
+> Empresa ficticia (kit simulado del Challenge ONE AI for Business G11). Documento generado por `scripts/build_docs.py` el 2026-11-28.
 
 
 Escala: probabilidad e impacto de 1 a 5; nivel = probabilidad × impacto (1–7 bajo, 8–14 medio, 15–25 alto). El riesgo residual supone los controles implementados y verificados.

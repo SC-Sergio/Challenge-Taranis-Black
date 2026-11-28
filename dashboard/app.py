@@ -329,12 +329,12 @@ elif view.startswith("6"):
     kpi(cols[0], "Beneficio monetario año 1", usd(r["beneficio_monetario_anio1"]))
     kpi(cols[1], "Beneficio neto año 1", usd(r["beneficio_neto_anio1"]), "", "good" if r["beneficio_neto_anio1"] >= 0 else "bad")
     kpi(cols[2], "ROI año 1", "n/d" if pd.isna(r["roi_anio1_pct"]) else f"{r['roi_anio1_pct']:.1f} %".replace(".", ","), "", "good" if r["roi_anio1_pct"] >= 0 else "bad")
-    kpi(cols[3], "Recuperación", "No se recupera" if pd.isna(r["payback_meses"]) else f"{r['payback_meses']:.1f} meses".replace(".", ","), "tras la puesta en marcha")
+    kpi(cols[3], "Recuperación", "No se recupera" if pd.isna(r["payback_meses"]) else f"{r['payback_meses']:.1f} meses".replace(".", ","), "a adopción plena; excluye la rampa del año 1")
     st.write("")
     cols = st.columns(3)
     kpi(cols[0], "Horas liberadas año 1", f"{r['horas_liberadas_anio1']:,.0f} h".replace(",", "."))
     kpi(cols[1], "Valor de capacidad (no caja)", usd(r["valor_capacidad_liberada"]))
-    kpi(cols[2], "ROI ampliado con capacidad", "n/d" if pd.isna(r["roi_ampliado_con_capacidad_pct"]) else f"{r['roi_ampliado_con_capacidad_pct']:.1f} %".replace(".", ","))
+    kpi(cols[2], "ROI ampliado con capacidad", "n/d" if pd.isna(r["roi_ampliado_con_capacidad_pct"]) else f"{r['roi_ampliado_con_capacidad_pct']:.1f} %".replace(".", ","), "indicativo: puede solapar el ahorro de horas extras")
     if not s.captura:
         st.info("Esta iniciativa no tiene beneficio monetario modelado (el aumento de conversión no es estimable con el kit): su ROI monetario es −100 % por definición; su valor es capacidad liberada.")
     with st.expander("Supuestos de la iniciativa"):

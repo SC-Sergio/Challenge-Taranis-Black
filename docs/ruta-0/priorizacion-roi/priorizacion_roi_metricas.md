@@ -1,5 +1,5 @@
 # Priorización, ROI y métricas (Ruta 0 · Etapa 2)
-> Empresa ficticia (kit simulado del Challenge ONE AI for Business G11). Documento generado por `scripts/build_docs.py` el 2026-11-27.
+> Empresa ficticia (kit simulado del Challenge ONE AI for Business G11). Documento generado por `scripts/build_docs.py` el 2026-11-28.
 
 
 ## 1. Matriz Esfuerzo × Impacto

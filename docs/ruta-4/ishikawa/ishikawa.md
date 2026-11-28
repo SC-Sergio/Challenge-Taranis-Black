@@ -1,5 +1,5 @@
 # Diagrama de Ishikawa (6M) y causas raíz
-> Empresa ficticia (kit simulado del Challenge ONE AI for Business G11). Documento generado por `scripts/build_docs.py` el 2026-11-27.
+> Empresa ficticia (kit simulado del Challenge ONE AI for Business G11). Documento generado por `scripts/build_docs.py` el 2026-11-28.
 
 
 **Problema central:** Ciclo pedido–despacho > 5 días hábiles (meta 24 h) y cierre contable de 7 días (meta 2) con errores de facturación, fletes de emergencia y cancelaciones.

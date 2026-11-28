@@ -1,5 +1,5 @@
 # AI Canvas — tres casos de uso (Ruta 0 · Etapa 1)
-> Empresa ficticia (kit simulado del Challenge ONE AI for Business G11). Documento generado por `scripts/build_docs.py` el 2026-11-27.
+> Empresa ficticia (kit simulado del Challenge ONE AI for Business G11). Documento generado por `scripts/build_docs.py` el 2026-11-28.
 
 
 Los casos se validaron contra el kit. El alcance inicial propuesto (A: pedidos y documentos; B: anomalías y conciliación; C: copiloto comercial) se mantuvo con un ajuste: la iniciativa A incorpora la **precalificación crediticia y la matriz de alzada**, porque la espera de aprobación (24–48 h) es el mayor tiempo conocido del proceso y la mayor bolsa de pérdida estimada (USD 1,25 M/año). La iniciativa C se orienta a **validar las propuestas en origen**, porque las propuestas incompletas son una causa raíz del Ishikawa.

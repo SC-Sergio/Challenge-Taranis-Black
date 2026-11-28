@@ -29,5 +29,10 @@ Este archivo es la **fuente única** de instrucciones; `AGENTS.md` y `CLAUDE.md`
 .venv\Scripts\python -m pytest                      # pruebas
 ```
 
+## Informe en Google Docs (ya creado)
+- Existe un documento nativo de Google Docs con el nombre recomendado, compartido como Lector. Su URL está solo en `private/entrega/ENTREGA_FINAL.md`: no publicarla.
+- Si el informe cambia: regenerar el DOCX y el PDF y actualizar **ese** documento; no crear duplicados. El navegador integrado no puede usar el selector de archivos ni abrir pestañas nuevas por sí solo: la subida y "Guardar como Documentos de Google" requieren un clic del estudiante.
+- Verificar el enlace sin sesión con un contexto de navegador sin cookies (Playwright) y comprobar la exportación `export?format=pdf`.
+
 ## Después de cada fase validada
 Actualizar documentación, matriz de trazabilidad y ESTADO_ACTUAL.md; ejecutar pruebas; commit coherente; sincronizar con GitHub.

@@ -17,7 +17,7 @@ Aplica a todo colaborador, contratista y proveedor que use herramientas de IA (g
 | **Res. CD/ANPD 15/2024** | Vigente. | Comunicación de incidentes de seguridad con riesgo o daño relevante: 3 días hábiles. |
 | **PL 2338/2023 (marco de IA, Brasil)** | **No es ley**: aprobado por el Senado (2024), en comisión especial de la Cámara. | Se monitorea; no genera obligaciones hoy. |
 | **Ley 19.628 (Chile)** | Vigente. | Solo si la empresa tratara datos personales en Chile (p. ej., una futura filial o clientes chilenos). |
-| **Ley 21.719 (Chile)** | Publicada en 2024; su vigencia fue postergada al **15-10-2027** por la Ley 21.855 (DO 23-11-2026). | Obligación **futura**: crea la Agencia de Protección de Datos Personales, nuevos derechos y régimen de sanciones. Preparación recomendada si hubiera operaciones en Chile. |
+| **Ley 21.719 (Chile)** | Publicada en 2024; su vigencia fue postergada al **15-10-2027** por la Ley 21.855 (D.O. 23-11-2026; texto oficial verificado en BCN). | Obligación **futura**: crea la Agencia de Protección de Datos Personales, nuevos derechos y régimen de sanciones. Preparación recomendada si hubiera operaciones en Chile. |
 | **NIST AI RMF 1.0 y perfil de IA generativa (NIST AI 600-1)** | Marco voluntario. | Referencia metodológica: funciones Gobernar, Mapear, Medir y Gestionar. |
 
 Ambas jurisdicciones **no** se aplican automáticamente a todas las operaciones: la LGPD rige las operaciones brasileñas del caso; la normativa chilena se incluye por el país del autor y como referencia comparada.

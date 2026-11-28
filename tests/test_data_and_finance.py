@@ -171,7 +171,7 @@ def test_projection_base_independent(fd):
     gross = gb[-1] * (1 + round(mb, 4)) + gd[-1] * (1 + round(md, 4))
     t4 = pl.loc["ing_bruto", "T4_real"]
     ratio = lambda k: -pl.loc[k, "T4_real"] / t4  # noqa: E731
-    cmv = -(pl.loc["cmv_mp", "anual_real"] + pl.loc["cmv_mo", "anual_real"]) / pl.loc["ing_bruto", "anual_real"]
+    cmv = ratio("cmv_mp") + ratio("cmv_mo")
     ebitda = gross * (1 - 0.17 - ratio("cancelaciones") - cmv - ratio("gx_comercial") - ratio("gx_fletes")
                       - ratio("gx_reentregas") - ratio("gx_pdd")) + pl.loc["gx_admin", "T4_real"] + pl.loc["gx_marketing", "T4_real"]
     assert res["ingresos_brutos"] == pytest.approx(gross)
@@ -182,6 +182,12 @@ def test_projection_scenarios_ordered(fd):
     t = F.projection_table(fd)
     e = t.set_index("escenario")["ebitda"]
     assert e["Conservador"] < e["Base"] < e["Optimista"]
+
+
+def test_projection_conservative_not_above_t4(fd):
+    """Un escenario conservador no debe superar el EBITDA del último trimestre real (auditoría A20)."""
+    e = F.projection_table(fd).set_index("escenario")["ebitda"]
+    assert e["Conservador"] <= fd.pl.loc["ebitda", "T4_real"]
 
 
 def test_recovery_full_returns_budget_ratio(fd):

@@ -324,11 +324,11 @@ def build(args) -> Path:
              "Reglas de emparejamiento concilian lo exacto; modelo de anomalías prioriza lo atípico (fase 2, con datos transaccionales); explicación preliminar redactada por IA",
              "Cierre ≤ 4 días (mes 6); ≥ 70 % conciliación automática"],
             ["**IA-3** Copiloto comercial B2B con validación en origen",
-             "> 40 % del tiempo comercial en tareas manuales; propuestas incompletas que generan retrabajo en Finanzas",
+             "> 40 % del tiempo comercial en tareas manuales (contexto del caso, no del kit de datos); propuestas incompletas que generan retrabajo en Finanzas",
              "Asistente generativo estructura notas en el CRM, verifica la propuesta contra catálogo y campos obligatorios y redacta borradores que el vendedor revisa",
              "≥ 90 % propuestas completas al primer envío"],
         ]
-        nested_table(c, ["Caso", "Problema (dato del kit)", "Cómo funciona", "Indicador clave"], rows, [3.0, 3.6, 5.2, 2.6])
+        nested_table(c, ["Caso", "Problema (dato del kit o del caso)", "Cómo funciona", "Indicador clave"], rows, [3.0, 3.6, 5.2, 2.6])
         link_para(c, "AI Canvas completos (20 campos por caso): ", BLOB + "docs/ruta-0/ai-canvas/AI_Canvas.md", "docs/ruta-0/ai-canvas/AI_Canvas.md")
 
     fill(t.rows[1].cells[1], casos)
@@ -337,7 +337,7 @@ def build(args) -> Path:
         rows = [
             ["IA-1", "**Generativa** (extracción y resumen) + visión/OCR", "Reglas deterministas de validación y matriz de alzada; importación controlada al ERP",
              "Los PDF tienen formatos variables (difícil para reglas fijas). No se usa IA predictiva de crédito: el kit no tiene historial de pagos por cliente para entrenarla."],
-            ["IA-2", "**Predictiva** (detección de anomalías no supervisada) + generativa para explicar", "Conciliación por reglas y umbrales de materialidad",
+            ["IA-2", "**Aprendizaje automático no supervisado** (detección de anomalías, fase 2) + generativa para explicar; fase 1 = automatización tradicional", "Conciliación por reglas y umbrales de materialidad",
              "Emparejar registros idénticos es tradicional; encontrar atípicos entre miles de transacciones sí requiere un modelo. Con 4 trimestres agregados el modelo no se entrena: fase 1 = reglas."],
             ["IA-3", "**Generativa** (asistente de redacción y registro)", "Campos obligatorios y listas de validación",
              "Estructurar notas libres y redactar borradores es tarea de lenguaje natural."],
@@ -383,7 +383,7 @@ def build(args) -> Path:
         para(c, "**ROI del año 1 (escenario base; ROI en escenarios conservador / base / optimista):**", first=True)
         nested_table(c, ["Caso", "Costos año 1", "Beneficio monetario", "Beneficio neto", "ROI C / B / O", "Recuperación", "Horas liberadas"], rows,
                      [1.2, 2.1, 2.3, 2.1, 2.5, 2.0, 2.0])
-        para(c, "ROI = (beneficios − costos) / costos × 100. Los beneficios monetarios provienen solo de pérdidas estimadas en el kit, asignando cada pérdida a una sola iniciativa (sin doble conteo), con tasas de captura parciales y adopción progresiva; las ventas perdidas se convierten con un margen de contribución del 38 %. **Las horas liberadas son capacidad, no ahorro salarial**: no entran en el ROI. IA-3 no tiene beneficio monetario modelado (el aumento de conversión no es estimable con el kit).", size=8.3, color=MUTED)
+        para(c, "ROI = (beneficios − costos) / costos × 100. Los beneficios monetarios provienen solo de pérdidas estimadas en el kit, asignando cada pérdida a una sola iniciativa (sin doble conteo), con tasas de captura parciales y adopción progresiva; las ventas perdidas se convierten con un margen de contribución del 38 %. **Las horas liberadas son capacidad, no ahorro salarial**: no entran en el ROI. IA-3 no tiene beneficio monetario modelado (el aumento de conversión no es estimable con el kit). **La recuperación se calcula con el flujo mensual a adopción plena y excluye la rampa del año 1**: por eso IA-2 muestra ROI del año 1 negativo y recuperación menor a 12 meses.", size=8.3, color=MUTED)
         rows2 = [[m[0], m[1], m[2], m[3]] for m in C.METRICS if m[1] in ("Ciclo firma → despacho", "Homologación de crédito", "Precisión de extracción", "Adopción", "Días de cierre contable", "Precisión de alertas", "Propuestas completas al primer envío", "Satisfacción de usuarios")]
         para(c, "**Métricas de éxito y metas de adopción (selección):**")
         nested_table(c, ["Caso", "Métrica", "Línea base", "Meta"], rows2, [1.2, 5.0, 3.6, 4.6])
@@ -418,9 +418,9 @@ def build(args) -> Path:
     fill(t.rows[1].cells[1], politica)
 
     def riesgos(c):
-        para(c, "**Marco legal considerado (verificado al 27-11-2026):**", first=True)
+        para(c, "**Marco legal considerado (verificado en los textos oficiales de BCN y Planalto al 28-11-2026):**", first=True)
         para(c, "**Brasil — LGPD (Ley 13.709/2018):** aplica a las operaciones de Taranis Black en Brasil (art. 3). Bases legales (art. 7), derechos de titulares (art. 18), revisión de decisiones automatizadas (art. 20), transferencia internacional (art. 33), encarregado (art. 41), seguridad (art. 46) e incidentes (art. 48; la ANPD exige comunicar en 3 días hábiles, Res. CD/ANPD 15/2024). Multas de hasta 2 % de la facturación, con tope de R$ 50 millones por infracción (art. 52). El PL 2338/2023 sobre IA aún no es ley.", bullet=True)
-        para(c, "**Chile (país del estudiante):** hoy rige la **Ley 19.628**. La **Ley 21.719** (nueva ley de datos y Agencia de Protección de Datos) fue publicada en 2024 y, tras la **Ley 21.855** (nov. 2026), entra en vigencia el **15-10-2027**: es una obligación futura, no vigente. Solo aplicaría si Taranis Black tratara datos en Chile.", bullet=True)
+        para(c, "**Chile (país del estudiante):** hoy rige la **Ley 19.628**. La **Ley 21.719** (nueva ley de datos y Agencia de Protección de Datos) fue publicada en 2024 y, tras la **Ley 21.855** (D.O. 23-11-2026), entra en vigencia el **15-10-2027**: es una obligación futura, no vigente. Solo aplicaría si Taranis Black tratara datos en Chile.", bullet=True)
         rows = []
         for r in C.RISKS[:6]:
             rows.append([r[0], f"{r[1] * r[2]}", r[3], r[5], f"{r[6] * r[7]}"])
@@ -486,8 +486,10 @@ def build(args) -> Path:
             ("Anomalías", "Identifica desviaciones materiales con umbrales explícitos (anual ≥ USD 250 mil o ≥ 25 % con ≥ USD 100 mil; trimestral ≥ USD 100 mil y ≥ 20 %). Para cada una: partida, período, presupuesto, real, desviación, interpretación, causa posible, evidencia, confianza y acción."),
             ("Proyección", "Con solo 4 trimestres, no entrenes modelos. Proyecta el próximo trimestre en USD con escenarios conservador, base y optimista a partir del T4 real y supuestos explícitos; agrega sensibilidad y limitaciones."),
         ]
-        nested_table(c, ["Etapa", "Prompt (resumen fiel)"], [[a, b] for a, b in prompts_], [2.6, 11.8], size=7.6)
-        para(c, "**Errores detectados y corregidos con revisión:** severidad inicial demasiado amplia (se recalibró); suma de impactos de la hoja 3 descartada como ahorro (superposición); fecha de vigencia de la Ley 21.719 corregida tras verificar la Ley 21.855.", size=8.3)
+        nested_table(c, ["Etapa", "Instrucción operativa (reformulación del prompt maestro)"], [[a, b] for a, b in prompts_], [2.6, 11.8], size=7.6)
+        para(c, "El estudiante entregó a Claude Code un prompt maestro con el alcance y las restricciones; las instrucciones de la tabla son su desglose operativo, reformulado (no son textos literales tecleados por el estudiante).", size=8.0, color=MUTED)
+        para(c, "**Errores detectados y corregidos con revisión:** severidad inicial demasiado amplia (se recalibró); suma de impactos de la hoja 3 descartada como ahorro (superposición); fecha de vigencia de la Ley 21.719 corregida tras verificar la Ley 21.855; en la auditoría independiente final, el CMV de la proyección pasó a la proporción de T4 para que el escenario conservador no superara al T4 real.", size=8.3)
+        para(c, "**Supervisión humana de este trabajo:** el estudiante definió alcance y restricciones, aprobó las decisiones de alcance, confirmó sus datos de identificación y revisa el informe antes de enviarlo. Los controles automáticos (205 recálculos y pruebas) no sustituyen esa revisión.", size=8.3)
         link_para(c, "Registro completo de prompts, entradas, salidas y correcciones: ", BLOB + "prompts/registro_prompts.md", "prompts/registro_prompts.md")
 
     fill(t.rows[1].cells[1], prompts)
@@ -507,7 +509,7 @@ def build(args) -> Path:
                 for _, r in sel.iterrows()]
         para(c, f"**{len(an)} desviaciones materiales** detectadas con criterios explícitos ({(an.severidad == 'Crítica').sum()} críticas). Partidas anuales desfavorables (costos en negativo):", first=True)
         nested_table(c, ["Partida", "Presupuesto", "Real", "Desviación", "%", "Severidad"], rows, [4.4, 2.2, 2.2, 2.2, 1.3, 1.6], size=7.4)
-        para(c, "**Lectura:** fletes, reentregas, provisión PDD, cancelaciones y gastos administrativos **empeoran en cada trimestre** (p. ej., reentregas: −144 % en T1 a −333 % en T4). Explican la caída del EBITDA (−USD 4,08 M; −41 %). El impuesto a la renta menor (+USD 1,47 M) es un efecto mecánico, no una mejora.", size=8.3)
+        para(c, "**Lectura:** fletes, reentregas, provisión PDD, cancelaciones y gastos administrativos **empeoran en cada trimestre en USD y frente al presupuesto** (p. ej., desviación de reentregas: −144 % en T1 a −333 % en T4); gastos comerciales, marketing y mano de obra se mantienen cerca del presupuesto. Explican la caída del EBITDA (−USD 4,08 M; −41 %). El impuesto a la renta menor (+USD 1,47 M) es un efecto mecánico, no una mejora.", size=8.3)
         para(c, "**Calidad de datos (no son anomalías financieras):** ingresos por producto (USD 47,4 M) ≠ estado de resultados (USD 48,5 M); los USD 1,11 M de morosidad son la provisión total y no el exceso (USD 670 mil); los impactos de la hoja 3 no son aditivos. 17 incidencias documentadas.", size=8.3, color=MUTED)
         link_para(c, "Tabla completa de anomalías e incidencias: ", BLOB + "docs/ruta-4/analisis-financiero/anomalias_y_calidad.md", "anomalias_y_calidad.md")
 
@@ -516,8 +518,9 @@ def build(args) -> Path:
     def proyeccion(c):
         pj = D["proj"].set_index("escenario")
         pl = D["pl"]
+        cmv_t4 = -(pl.loc["cmv_mp", "T4_real"] + pl.loc["cmv_mo", "T4_real"]) / pl.loc["ing_bruto", "T4_real"]
         rows = []
-        for k, lab in [("ingresos_brutos", "Ingresos brutos"), ("ingresos_netos", "Ingresos netos"), ("costos_totales", "Costos totales"),
+        for k, lab in [("ingresos_brutos", "Ingresos brutos"), ("ingresos_netos", "Ingresos netos"), ("costos_totales", "Deducciones, costos y gastos"),
                        ("ebitda", "EBITDA"), ("margen_ebitda_s_brutos", "Margen EBITDA / ingresos brutos")]:
             vals = [pct(pj.loc[s, k], 1, sign=False) if "margen" in k else usd_m(pj.loc[s, k]) for s in ["Conservador", "Base", "Optimista"]]
             ref = {"ingresos_brutos": usd_m(pl.loc["ing_bruto", "T4_real"]), "ingresos_netos": usd_m(pl.loc["ing_neto", "T4_real"]),
@@ -528,7 +531,7 @@ def build(args) -> Path:
         nested_table(c, ["Concepto", "T4 real", "Conservador", "Base", "Optimista"], rows, [4.4, 2.5, 2.5, 2.5, 2.5], size=7.6)
         for s in D["scen"]:
             para(c, f"**{s['nombre']}:** " + " ".join(s["notas"]), size=8.0, bullet=True)
-        para(c, "**Supuestos comunes:** impuestos sobre ventas 17 % (observado); CMV en la proporción anual real; gastos administrativos y de marketing al nivel de T4. **Sensibilidad:** ±1 p.p. en fletes o CMV mueve el EBITDA en ±USD 144 mil por trimestre. **Limitaciones:** un solo año de datos (sin estacionalidad estimable), sin datos por pedido; no es un pronóstico estadístico.", size=8.0)
+        para(c, f"**Supuestos comunes:** impuestos sobre ventas 17 % (observado); CMV en la proporción real de T4 ({cmv_t4 * 100:.1f} %)".replace(".", ",") + "; gastos administrativos y de marketing al nivel de T4. **Sensibilidad:** ±1 p.p. en fletes o CMV mueve el EBITDA en ±USD 144 mil por trimestre. **Limitaciones:** un solo año de datos (sin estacionalidad estimable), sin datos por pedido; no es un pronóstico estadístico.", size=8.0)
         picture(c, FIG / "fin_04_proyeccion_escenarios.png", 13.0)
 
     fill(t.rows[4].cells[1], proyeccion)

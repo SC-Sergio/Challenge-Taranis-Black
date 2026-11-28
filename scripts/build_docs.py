@@ -344,7 +344,7 @@ Estas son **diferencias de alcance, definición o formato**, no anomalías finan
     prow = []
     for k, lab in [("ingresos_b2b", "Ingresos B2B"), ("ingresos_d2c", "Ingresos D2C"), ("ingresos_brutos", "Ingresos brutos"), ("impuestos_ventas", "Impuestos sobre ventas"),
                    ("cancelaciones", "Cancelaciones"), ("ingresos_netos", "Ingresos netos"), ("cmv", "CMV"), ("utilidad_bruta", "Utilidad bruta"), ("fletes", "Fletes"),
-                   ("reentregas", "Reentregas"), ("provision_pdd", "Provisión PDD"), ("opex_total", "OPEX total"), ("costos_totales", "Costos totales"), ("ebitda", "EBITDA")]:
+                   ("reentregas", "Reentregas"), ("provision_pdd", "Provisión PDD"), ("opex_total", "OPEX total"), ("costos_totales", "Deducciones, costos y gastos"), ("ebitda", "EBITDA")]:
         prow.append([lab] + [usd(v) for v in pj[k]])
     prow.append(["Margen EBITDA / ingresos brutos"] + [f"{v * 100:.1f} %".replace(".", ",") for v in pj["margen_ebitda_s_brutos"]])
     notes = "\n".join(f"- **{s['nombre']}:** " + " ".join(s["notas"]) for s in scen)
@@ -359,7 +359,7 @@ Referencia T4 real: ingresos brutos {usd(pl.loc['ing_bruto', 'T4_real'])}; EBITD
 
 ## Supuestos
 {notes}
-- Comunes: impuestos sobre ventas 17,0 % de los ingresos brutos (observado en los 4 trimestres); CMV (materia prima + mano de obra) en la proporción anual real (42,4 %); gastos comerciales en la proporción de T4; gastos administrativos y marketing al monto de T4.
+- Comunes: impuestos sobre ventas 17,0 % de los ingresos brutos (observado en los 4 trimestres); CMV (materia prima + mano de obra) en la proporción real de T4 (43,5 %); gastos comerciales en la proporción de T4; gastos administrativos y marketing al monto de T4.
 
 ![Proyección](../../../assets/figures/fin_04_proyeccion_escenarios.png)
 
@@ -404,9 +404,9 @@ EVIDENCE = [
     ("EV-012", "Proyección del próximo trimestre", "Escenarios conservador/base/optimista en USD con supuestos y sensibilidad", "docs/ruta-4/analisis-financiero/proyeccion.md", "assets/figures/fin_04_proyeccion_escenarios.png", "Python", "Ruta 4 · E2", "No es un pronóstico estadístico"),
     ("EV-013", "Dashboard funcional (7 vistas)", "Streamlit + Plotly ejecutado localmente; captura real", "dashboard/app.py", "evidencias/capturas/dashboard_1_resumen_1920x1080.png", "Streamlit; captura con Microsoft Edge (Playwright)", "Ruta 4 · E2", "Ejecutar run_dashboard.bat"),
     ("EV-014", "Simulador de ROI y escenarios", "Supuestos editables que recalculan ROI y proyección (capturas reales)", "dashboard/app.py", "evidencias/capturas/dashboard_6_roi_1366x768.png", "Streamlit", "Ruta 0 · E2 / Ruta 4 · E2", "Vistas 5 y 6 del dashboard"),
-    ("EV-015", "Registro de prompts y uso de IA", "Prompts usados, modelo/herramienta, entradas, salidas, errores y correcciones", "prompts/registro_prompts.md", None, "Claude Code (Claude Opus 5.5)", "Ruta 4 · E2", "Declara qué se hizo y qué no"),
-    ("EV-016", "Pruebas automatizadas e informe QA", "Pruebas pytest de datos, cálculos, ROI, Excel, dashboard y privacidad", "docs/qa/informe_qa.md", "evidencias/capturas/dashboard_5_escenarios_movil_390x844.png", "pytest + Playwright", "Calidad", "Resultados reales de ejecución"),
-    ("EV-017", "Supervisión humana (Human-in-the-Loop)", "Puntos de control humano en cada iniciativa y en el TO-BE", "docs/ruta-4/procesos/procesos_as_is_to_be.md#puntos-de-supervisión-humana-human-in-the-loop", "assets/figures/r4_04_proceso_to_be.png", "Diseño propio", "Ruta 0 · E1 / Ruta 4 · E1", "Violeta = decisión humana"),
+    ("EV-015", "Registro de prompts y uso de IA", "Prompt maestro, instrucciones operativas, modelo/herramienta, entradas, salidas, errores y correcciones", "prompts/registro_prompts.md", None, "Claude Code (Claude Opus 5.5)", "Ruta 4 · E2", "Declara qué se hizo y qué no"),
+    ("EV-016", "Pruebas automatizadas e informe QA", "Pruebas pytest de datos, cálculos, ROI, Excel, dashboard y privacidad", "docs/qa/informe_qa.md", None, "pytest + Playwright", "Calidad", "Resultados reales de ejecución"),
+    ("EV-017", "Supervisión humana (Human-in-the-Loop)", "Puntos de control humano en cada iniciativa y en el TO-BE", "docs/ruta-4/procesos/procesos_as_is_to_be.md#puntos-de-supervisión-humana-human-in-the-loop", "assets/figures/r4_04_proceso_to_be.png", "Diseño propio", "Ruta 0 · E1 / Ruta 4 · E1", "Diseño propuesto (violeta = decisión humana); la revisión del informe la hace el estudiante"),
     ("EV-018", "Repositorio reproducible", "Código, datos procesados, documentación y continuidad", "README.md", None, "Git + GitHub", "Todas", "Materiales originales del curso excluidos"),
 ]
 

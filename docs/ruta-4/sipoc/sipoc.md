@@ -1,5 +1,5 @@
 # Matriz SIPOC — Aprobación de pedidos, facturación y despacho B2B
-> Empresa ficticia (kit simulado del Challenge ONE AI for Business G11). Documento generado por `scripts/build_docs.py` el 2026-11-27.
+> Empresa ficticia (kit simulado del Challenge ONE AI for Business G11). Documento generado por `scripts/build_docs.py` el 2026-11-28.
 
 
 **Alcance:** Desde la recepción de la propuesta comercial firmada hasta la expedición del pedido desde el CD de Joinville (SC).
