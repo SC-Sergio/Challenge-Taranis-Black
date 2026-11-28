@@ -1,0 +1,96 @@
+key,etiqueta,tipo,periodo,presupuesto,real,desv_abs,desv_pct
+ing_b2b,Ingresos canal B2B corporativo,ingreso,T1,7500000.0,7750000.0,250000.0,0.03333333333333333
+ing_b2b,Ingresos canal B2B corporativo,ingreso,T2,8000000.0,8200000.0,200000.0,0.025
+ing_b2b,Ingresos canal B2B corporativo,ingreso,T3,8900000.0,8600000.0,-300000.0,-0.033707865168539325
+ing_b2b,Ingresos canal B2B corporativo,ingreso,T4,9600000.0,9050000.0,-550000.0,-0.057291666666666664
+ing_b2b,Ingresos canal B2B corporativo,ingreso,anual,34000000.0,33600000.0,-400000.0,-0.011764705882352941
+ing_d2c,Ingresos canal D2C / e-commerce,ingreso,T1,3200000.0,3100000.0,-100000.0,-0.03125
+ing_d2c,Ingresos canal D2C / e-commerce,ingreso,T2,3400000.0,3550000.0,150000.0,0.04411764705882353
+ing_d2c,Ingresos canal D2C / e-commerce,ingreso,T3,3800000.0,3900000.0,100000.0,0.02631578947368421
+ing_d2c,Ingresos canal D2C / e-commerce,ingreso,T4,4200000.0,4350000.0,150000.0,0.03571428571428571
+ing_d2c,Ingresos canal D2C / e-commerce,ingreso,anual,14600000.0,14900000.0,300000.0,0.02054794520547945
+ing_bruto,Ingresos brutos totales,subtotal,T1,10700000.0,10850000.0,150000.0,0.014018691588785047
+ing_bruto,Ingresos brutos totales,subtotal,T2,11400000.0,11750000.0,350000.0,0.03070175438596491
+ing_bruto,Ingresos brutos totales,subtotal,T3,12700000.0,12500000.0,-200000.0,-0.015748031496062992
+ing_bruto,Ingresos brutos totales,subtotal,T4,13800000.0,13400000.0,-400000.0,-0.028985507246376812
+ing_bruto,Ingresos brutos totales,subtotal,anual,48600000.0,48500000.0,-100000.0,-0.00205761316872428
+impuestos,"Impuestos sobre ventas (ICMS, PIS, COFINS)",deduccion,T1,-1819000.0,-1844500.0,-25500.0,-0.014018691588785047
+impuestos,"Impuestos sobre ventas (ICMS, PIS, COFINS)",deduccion,T2,-1938000.0,-1997500.0,-59500.0,-0.03070175438596491
+impuestos,"Impuestos sobre ventas (ICMS, PIS, COFINS)",deduccion,T3,-2159000.0,-2125000.0,34000.0,0.015748031496062992
+impuestos,"Impuestos sobre ventas (ICMS, PIS, COFINS)",deduccion,T4,-2346000.0,-2278000.0,68000.0,0.028985507246376812
+impuestos,"Impuestos sobre ventas (ICMS, PIS, COFINS)",deduccion,anual,-8262000.0,-8245000.0,17000.0,0.00205761316872428
+cancelaciones,Cancelaciones y descartes por retraso logístico,deduccion,T1,-120000.0,-195000.0,-75000.0,-0.625
+cancelaciones,Cancelaciones y descartes por retraso logístico,deduccion,T2,-130000.0,-240000.0,-110000.0,-0.8461538461538461
+cancelaciones,Cancelaciones y descartes por retraso logístico,deduccion,T3,-150000.0,-380000.0,-230000.0,-1.5333333333333334
+cancelaciones,Cancelaciones y descartes por retraso logístico,deduccion,T4,-160000.0,-420000.0,-260000.0,-1.625
+cancelaciones,Cancelaciones y descartes por retraso logístico,deduccion,anual,-560000.0,-1235000.0,-675000.0,-1.2053571428571428
+ing_neto,Ingresos operativos netos,subtotal,T1,8761000.0,8810500.0,49500.0,0.0056500399497774224
+ing_neto,Ingresos operativos netos,subtotal,T2,9332000.0,9512500.0,180500.0,0.019342048864123447
+ing_neto,Ingresos operativos netos,subtotal,T3,10391000.0,9995000.0,-396000.0,-0.03810990280050043
+ing_neto,Ingresos operativos netos,subtotal,T4,11294000.0,10702000.0,-592000.0,-0.05241721267929874
+ing_neto,Ingresos operativos netos,subtotal,anual,39778000.0,39020000.0,-758000.0,-0.019055759465030922
+cmv_mp,Materia prima y componentes,costo,T1,-3600000.0,-3650000.0,-50000.0,-0.013888888888888888
+cmv_mp,Materia prima y componentes,costo,T2,-3850000.0,-3920000.0,-70000.0,-0.01818181818181818
+cmv_mp,Materia prima y componentes,costo,T3,-4250000.0,-4380000.0,-130000.0,-0.03058823529411765
+cmv_mp,Materia prima y componentes,costo,T4,-4600000.0,-4750000.0,-150000.0,-0.03260869565217391
+cmv_mp,Materia prima y componentes,costo,anual,-16300000.0,-16700000.0,-400000.0,-0.024539877300613498
+cmv_mo,Mano de obra fabril y montaje directo,costo,T1,-850000.0,-870000.0,-20000.0,-0.023529411764705882
+cmv_mo,Mano de obra fabril y montaje directo,costo,T2,-900000.0,-920000.0,-20000.0,-0.022222222222222223
+cmv_mo,Mano de obra fabril y montaje directo,costo,T3,-980000.0,-1020000.0,-40000.0,-0.04081632653061224
+cmv_mo,Mano de obra fabril y montaje directo,costo,T4,-1050000.0,-1080000.0,-30000.0,-0.02857142857142857
+cmv_mo,Mano de obra fabril y montaje directo,costo,anual,-3780000.0,-3890000.0,-110000.0,-0.0291005291005291
+lucro_bruto,Utilidad bruta operacional,subtotal,T1,4311000.0,4290500.0,-20500.0,-0.004755277197865925
+lucro_bruto,Utilidad bruta operacional,subtotal,T2,4582000.0,4672500.0,90500.0,0.01975120034919249
+lucro_bruto,Utilidad bruta operacional,subtotal,T3,5161000.0,4595000.0,-566000.0,-0.10966866886262353
+lucro_bruto,Utilidad bruta operacional,subtotal,T4,5644000.0,4872000.0,-772000.0,-0.13678242381289865
+lucro_bruto,Utilidad bruta operacional,subtotal,anual,19698000.0,18430000.0,-1268000.0,-0.0643720174637019
+gx_comercial,Gastos comerciales (comisiones y SDR),gasto,T1,-680000.0,-690000.0,-10000.0,-0.014705882352941176
+gx_comercial,Gastos comerciales (comisiones y SDR),gasto,T2,-720000.0,-735000.0,-15000.0,-0.020833333333333332
+gx_comercial,Gastos comerciales (comisiones y SDR),gasto,T3,-800000.0,-790000.0,10000.0,0.0125
+gx_comercial,Gastos comerciales (comisiones y SDR),gasto,T4,-860000.0,-850000.0,10000.0,0.011627906976744186
+gx_comercial,Gastos comerciales (comisiones y SDR),gasto,anual,-3060000.0,-3065000.0,-5000.0,-0.0016339869281045752
+gx_fletes,Fletes y logística de entrega (CD),gasto,T1,-520000.0,-680000.0,-160000.0,-0.3076923076923077
+gx_fletes,Fletes y logística de entrega (CD),gasto,T2,-560000.0,-790000.0,-230000.0,-0.4107142857142857
+gx_fletes,Fletes y logística de entrega (CD),gasto,T3,-620000.0,-1050000.0,-430000.0,-0.6935483870967742
+gx_fletes,Fletes y logística de entrega (CD),gasto,T4,-680000.0,-1220000.0,-540000.0,-0.7941176470588235
+gx_fletes,Fletes y logística de entrega (CD),gasto,anual,-2380000.0,-3740000.0,-1360000.0,-0.5714285714285714
+gx_reentregas,Reentregas y multas por divergencia de pedido,gasto,T1,-45000.0,-110000.0,-65000.0,-1.4444444444444444
+gx_reentregas,Reentregas y multas por divergencia de pedido,gasto,T2,-50000.0,-145000.0,-95000.0,-1.9
+gx_reentregas,Reentregas y multas por divergencia de pedido,gasto,T3,-55000.0,-210000.0,-155000.0,-2.8181818181818183
+gx_reentregas,Reentregas y multas por divergencia de pedido,gasto,T4,-60000.0,-260000.0,-200000.0,-3.3333333333333335
+gx_reentregas,Reentregas y multas por divergencia de pedido,gasto,anual,-210000.0,-725000.0,-515000.0,-2.4523809523809526
+gx_admin,Gastos administrativos y sistemas heredados,gasto,T1,-410000.0,-430000.0,-20000.0,-0.04878048780487805
+gx_admin,Gastos administrativos y sistemas heredados,gasto,T2,-420000.0,-460000.0,-40000.0,-0.09523809523809523
+gx_admin,Gastos administrativos y sistemas heredados,gasto,T3,-450000.0,-540000.0,-90000.0,-0.2
+gx_admin,Gastos administrativos y sistemas heredados,gasto,T4,-480000.0,-590000.0,-110000.0,-0.22916666666666666
+gx_admin,Gastos administrativos y sistemas heredados,gasto,anual,-1760000.0,-2020000.0,-260000.0,-0.14772727272727273
+gx_pdd,Provisión para deudores dudosos (morosidad B2B),gasto,T1,-95000.0,-160000.0,-65000.0,-0.6842105263157895
+gx_pdd,Provisión para deudores dudosos (morosidad B2B),gasto,T2,-105000.0,-220000.0,-115000.0,-1.0952380952380953
+gx_pdd,Provisión para deudores dudosos (morosidad B2B),gasto,T3,-115000.0,-340000.0,-225000.0,-1.9565217391304348
+gx_pdd,Provisión para deudores dudosos (morosidad B2B),gasto,T4,-125000.0,-390000.0,-265000.0,-2.12
+gx_pdd,Provisión para deudores dudosos (morosidad B2B),gasto,anual,-440000.0,-1110000.0,-670000.0,-1.5227272727272727
+gx_marketing,Marketing institucional y generación de demanda,gasto,T1,-450000.0,-440000.0,10000.0,0.022222222222222223
+gx_marketing,Marketing institucional y generación de demanda,gasto,T2,-480000.0,-490000.0,-10000.0,-0.020833333333333332
+gx_marketing,Marketing institucional y generación de demanda,gasto,T3,-520000.0,-510000.0,10000.0,0.019230769230769232
+gx_marketing,Marketing institucional y generación de demanda,gasto,T4,-550000.0,-560000.0,-10000.0,-0.01818181818181818
+gx_marketing,Marketing institucional y generación de demanda,gasto,anual,-2000000.0,-2000000.0,0.0,0.0
+ebitda,EBITDA,subtotal,T1,2111000.0,1780500.0,-330500.0,-0.15656087162482235
+ebitda,EBITDA,subtotal,T2,2247000.0,1832500.0,-414500.0,-0.1844681797952826
+ebitda,EBITDA,subtotal,T3,2601000.0,1155000.0,-1446000.0,-0.5559400230680508
+ebitda,EBITDA,subtotal,T4,2889000.0,1002000.0,-1887000.0,-0.6531671858774662
+ebitda,EBITDA,subtotal,anual,9848000.0,5770000.0,-4078000.0,-0.41409423233143783
+gx_financieros,Gastos financieros netos e intereses,financiero,T1,-180000.0,-210000.0,-30000.0,-0.16666666666666666
+gx_financieros,Gastos financieros netos e intereses,financiero,T2,-190000.0,-240000.0,-50000.0,-0.2631578947368421
+gx_financieros,Gastos financieros netos e intereses,financiero,T3,-210000.0,-290000.0,-80000.0,-0.38095238095238093
+gx_financieros,Gastos financieros netos e intereses,financiero,T4,-230000.0,-320000.0,-90000.0,-0.391304347826087
+gx_financieros,Gastos financieros netos e intereses,financiero,anual,-810000.0,-1060000.0,-250000.0,-0.30864197530864196
+ir_csll,IRPJ y CSLL provisionados,impuesto_renta,T1,-656540.0,-533970.0,122570.0,0.18669083376488865
+ir_csll,IRPJ y CSLL provisionados,impuesto_renta,T2,-699380.0,-541450.0,157930.0,0.22581429265921243
+ir_csll,IRPJ y CSLL provisionados,impuesto_renta,T3,-812940.0,-294100.0,518840.0,0.6382266833960686
+ir_csll,IRPJ y CSLL provisionados,impuesto_renta,T4,-904060.0,-231880.0,672180.0,0.7435125987213238
+ir_csll,IRPJ y CSLL provisionados,impuesto_renta,anual,-3072920.0,-1601400.0,1471520.0,0.47886700597477316
+lucro_liquido,Resultado líquido del ejercicio,subtotal,T1,1274460.0,1036530.0,-237930.0,-0.18669083376488865
+lucro_liquido,Resultado líquido del ejercicio,subtotal,T2,1357620.0,1051050.0,-306570.0,-0.22581429265921243
+lucro_liquido,Resultado líquido del ejercicio,subtotal,T3,1578060.0,570900.0,-1007160.0,-0.6382266833960686
+lucro_liquido,Resultado líquido del ejercicio,subtotal,T4,1754940.0,450120.0,-1304820.0,-0.7435125987213238
+lucro_liquido,Resultado líquido del ejercicio,subtotal,anual,5965080.0,3108600.0,-2856480.0,-0.47886700597477316

@@ -1,0 +1,25 @@
+# Material privado: originales del curso, informe con datos personales, respaldos y evidencias no públicas
+private/
+# Entornos y secretos
+.venv/
+venv/
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+token*.json
+cookies*
+# Python / herramientas
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+# Configuración local de agentes
+.claude/settings.local.json
+# Archivos temporales de Office y del sistema
+~$*
+*.tmp
+Thumbs.db
+.DS_Store

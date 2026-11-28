@@ -1,0 +1,271 @@
+{
+  "loss_pools": {
+    "horas_extras_auditorias": {
+      "usd": 180000,
+      "fuente": "Hoja 3: cierre contable (USD 180 mil/año)",
+      "tipo": "costo"
+    },
+    "pedidos_cancelados": {
+      "usd": 1250000,
+      "fuente": "Hoja 3: pedidos cancelados por lentitud (USD 1,25 M/año, ventas perdidas)",
+      "tipo": "ingreso"
+    },
+    "fletes_duplicados": {
+      "usd": 960000,
+      "fuente": "Hoja 3: fletes duplicados (USD 960 mil/año)",
+      "tipo": "costo"
+    },
+    "errores_facturacion": {
+      "usd": 390000,
+      "fuente": "Hoja 3: cancelación de boletos e intereses (USD 390 mil/año)",
+      "tipo": "costo"
+    },
+    "exceso_pdd": {
+      "usd": 670000,
+      "fuente": "P&L fila 19: provisión real − presupuestada (USD 1,11 M − 0,44 M)",
+      "tipo": "costo"
+    }
+  },
+  "margen_contribucion": 0.38,
+  "iniciativas": [
+    {
+      "codigo": "IA-1",
+      "nombre": "Procesamiento inteligente de pedidos y precalificación crediticia",
+      "supuestos": [
+        "Volumen: 180/200/220 pedidos B2B al mes (rango oficial del documento SIPOC).",
+        "Revisión manual actual: 40 min/pedido (oficial). Minutos ahorrados: 15/22/28 (supuesto).",
+        "Bolsas asignadas: pedidos cancelados (convertidos a margen de contribución del 38 %), fletes duplicados y errores de facturación.",
+        "Integración con el ERP heredado mediante importación controlada de archivos estructurados o RPA supervisada (no hay API)."
+      ],
+      "escenarios": [
+        {
+          "nombre": "Conservador",
+          "inversion_inicial": 140000,
+          "costo_recurrente_anual": 48000,
+          "capacitacion": 10000,
+          "adopcion": 0.6,
+          "meses_operacion_anio1": 6,
+          "captura": {
+            "pedidos_cancelados": 0.1,
+            "fletes_duplicados": 0.1,
+            "errores_facturacion": 0.1
+          },
+          "horas_ahorradas_anuales": 540.0,
+          "costo_hora": 41.03,
+          "margen_contribucion": 0.38
+        },
+        {
+          "nombre": "Base",
+          "inversion_inicial": 110000,
+          "costo_recurrente_anual": 40000,
+          "capacitacion": 8000,
+          "adopcion": 0.75,
+          "meses_operacion_anio1": 8,
+          "captura": {
+            "pedidos_cancelados": 0.2,
+            "fletes_duplicados": 0.2,
+            "errores_facturacion": 0.2
+          },
+          "horas_ahorradas_anuales": 880.0,
+          "costo_hora": 41.03,
+          "margen_contribucion": 0.38
+        },
+        {
+          "nombre": "Optimista",
+          "inversion_inicial": 90000,
+          "costo_recurrente_anual": 32000,
+          "capacitacion": 6000,
+          "adopcion": 0.9,
+          "meses_operacion_anio1": 9,
+          "captura": {
+            "pedidos_cancelados": 0.35,
+            "fletes_duplicados": 0.35,
+            "errores_facturacion": 0.35
+          },
+          "horas_ahorradas_anuales": 1232.0,
+          "costo_hora": 41.03,
+          "margen_contribucion": 0.38
+        }
+      ]
+    },
+    {
+      "codigo": "IA-2",
+      "nombre": "Detección de anomalías financieras y conciliación asistida",
+      "supuestos": [
+        "Bolsas asignadas: horas extras y auditorías (USD 180 mil) y exceso de provisión sobre presupuesto (USD 670 mil), no la provisión total.",
+        "Capacidad: equipo de cierre supuesto de 6 personas; reducción de 1/2/3 días del cierre (de 7 días actuales).",
+        "Las horas liberadas no se suman al beneficio monetario: parte de ellas ya está pagada como horas extras (riesgo de doble conteo)."
+      ],
+      "escenarios": [
+        {
+          "nombre": "Conservador",
+          "inversion_inicial": 90000,
+          "costo_recurrente_anual": 30000,
+          "capacitacion": 8000,
+          "adopcion": 0.6,
+          "meses_operacion_anio1": 6,
+          "captura": {
+            "horas_extras_auditorias": 0.2,
+            "exceso_pdd": 0.05
+          },
+          "horas_ahorradas_anuales": 576,
+          "costo_hora": 41.03,
+          "margen_contribucion": 0.38
+        },
+        {
+          "nombre": "Base",
+          "inversion_inicial": 70000,
+          "costo_recurrente_anual": 24000,
+          "capacitacion": 6000,
+          "adopcion": 0.75,
+          "meses_operacion_anio1": 8,
+          "captura": {
+            "horas_extras_auditorias": 0.4,
+            "exceso_pdd": 0.1
+          },
+          "horas_ahorradas_anuales": 1152,
+          "costo_hora": 41.03,
+          "margen_contribucion": 0.38
+        },
+        {
+          "nombre": "Optimista",
+          "inversion_inicial": 55000,
+          "costo_recurrente_anual": 18000,
+          "capacitacion": 5000,
+          "adopcion": 0.9,
+          "meses_operacion_anio1": 9,
+          "captura": {
+            "horas_extras_auditorias": 0.6,
+            "exceso_pdd": 0.2
+          },
+          "horas_ahorradas_anuales": 1728,
+          "costo_hora": 41.03,
+          "margen_contribucion": 0.38
+        }
+      ]
+    },
+    {
+      "codigo": "IA-3",
+      "nombre": "Copiloto comercial B2B con validación de propuestas en origen",
+      "supuestos": [
+        "27 vendedores activos (SDR, consultores y ejecutivos de cuentas en la base de RR. HH. simulada).",
+        "40 % del tiempo comercial en tareas manuales (contexto oficial); 1.840 h/año por persona (supuesto).",
+        "Sin beneficio monetario directo en el modelo: el aumento de conversión no puede estimarse con el kit y la reducción de errores ya se asignó a IA-1."
+      ],
+      "escenarios": [
+        {
+          "nombre": "Conservador",
+          "inversion_inicial": 45000,
+          "costo_recurrente_anual": 18000,
+          "capacitacion": 8000,
+          "adopcion": 0.5,
+          "meses_operacion_anio1": 6,
+          "captura": {},
+          "horas_ahorradas_anuales": 2980.7999999999997,
+          "costo_hora": 43.95,
+          "margen_contribucion": 0.38
+        },
+        {
+          "nombre": "Base",
+          "inversion_inicial": 35000,
+          "costo_recurrente_anual": 14000,
+          "capacitacion": 6000,
+          "adopcion": 0.7,
+          "meses_operacion_anio1": 8,
+          "captura": {},
+          "horas_ahorradas_anuales": 4968.0,
+          "costo_hora": 43.95,
+          "margen_contribucion": 0.38
+        },
+        {
+          "nombre": "Optimista",
+          "inversion_inicial": 28000,
+          "costo_recurrente_anual": 11000,
+          "capacitacion": 5000,
+          "adopcion": 0.85,
+          "meses_operacion_anio1": 9,
+          "captura": {},
+          "horas_ahorradas_anuales": 6955.2,
+          "costo_hora": 43.95,
+          "margen_contribucion": 0.38
+        }
+      ]
+    }
+  ],
+  "criterios_impacto": {
+    "Reducción de costos": 0.25,
+    "Reducción de errores": 0.2,
+    "Impacto en clientes": 0.2,
+    "Ahorro de tiempo": 0.15,
+    "Productividad": 0.1,
+    "Alineación estratégica": 0.1
+  },
+  "criterios_esfuerzo": {
+    "Complejidad técnica": 0.2,
+    "Disponibilidad de datos (inversa)": 0.2,
+    "Integración con sistemas": 0.2,
+    "Costo": 0.15,
+    "Capacitación": 0.1,
+    "Riesgo": 0.1,
+    "Dependencias": 0.05
+  },
+  "puntajes": {
+    "IA-1": {
+      "impacto": {
+        "Reducción de costos": 5,
+        "Reducción de errores": 5,
+        "Impacto en clientes": 5,
+        "Ahorro de tiempo": 5,
+        "Productividad": 4,
+        "Alineación estratégica": 5
+      },
+      "esfuerzo": {
+        "Complejidad técnica": 4,
+        "Disponibilidad de datos (inversa)": 2,
+        "Integración con sistemas": 4,
+        "Costo": 3,
+        "Capacitación": 2,
+        "Riesgo": 3,
+        "Dependencias": 3
+      }
+    },
+    "IA-2": {
+      "impacto": {
+        "Reducción de costos": 3,
+        "Reducción de errores": 4,
+        "Impacto en clientes": 2,
+        "Ahorro de tiempo": 4,
+        "Productividad": 4,
+        "Alineación estratégica": 4
+      },
+      "esfuerzo": {
+        "Complejidad técnica": 3,
+        "Disponibilidad de datos (inversa)": 4,
+        "Integración con sistemas": 4,
+        "Costo": 2,
+        "Capacitación": 2,
+        "Riesgo": 2,
+        "Dependencias": 4
+      }
+    },
+    "IA-3": {
+      "impacto": {
+        "Reducción de costos": 2,
+        "Reducción de errores": 3,
+        "Impacto en clientes": 4,
+        "Ahorro de tiempo": 4,
+        "Productividad": 4,
+        "Alineación estratégica": 4
+      },
+      "esfuerzo": {
+        "Complejidad técnica": 2,
+        "Disponibilidad de datos (inversa)": 2,
+        "Integración con sistemas": 3,
+        "Costo": 2,
+        "Capacitación": 3,
+        "Riesgo": 3,
+        "Dependencias": 2
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+key,producto,participacion_declarada,ppto_anual,real_anual,var_usd_excel,var_pct_excel,margen_bruto_declarado,cuello_botella,participacion_calc_ppto,participacion_calc_real
+ergopro,Taranis ErgoPro (Sillas Corporativas),0.485,23500000.0,23850000.0,350000.0,0.015,0.442,"Ventas calentadas, pero margen comprimida por fletes de emergencia y descartes",0.4895833333333333,0.5031645569620253
+smartdesk,Taranis SmartDesk (Mesas Elevatorias),0.275,13200000.0,12650000.0,-550000.0,-0.042,0.385,Retrasos en la homologación de crédito ponen en práctica la facturación de solicitudes B2B en 48h,0.275,0.2668776371308017
+silence,Taranis Silence (Cabines Acústicas),0.18,8600000.0,8100000.0,-500000.0,-0.058,0.52,Ciclo largo de ventas (90 días) y complejidad de logística con montaje técnico,0.17916666666666667,0.17088607594936708
+accesorios,Accesorios y Periféricos Ergonómicos,0.06,2700000.0,2800000.0,100000.0,0.037,0.61,Alto volumen y tíquete bajo; conciliación de boletos manuales sobrecarga equipo,0.05625,0.05907172995780591
+total,TOTAL TARANIS BLACK,1.0,48000000.0,47400000.0,-600000.0,-0.0125,0.43799999999999994,Desviación negativa consolidada de USD 600 mil debido a pérdidas operativas y fletes,1.0,1.0

@@ -1,0 +1,21 @@
+{
+  "fuente": "04_Base_de_colaboradores_People_Analytics.xlsx (solo agregados; colaboradores activos)",
+  "horas_mes": 176,
+  "finanzas_roles": [
+    "Asistente financiero",
+    "Analista de Crédito y Cobranza"
+  ],
+  "finanzas_n": 14,
+  "finanzas_salario_promedio_usd": 7220.71,
+  "costo_hora_finanzas": 41.03,
+  "comercial_roles": [
+    "SDR Junior",
+    "SDR Pleno",
+    "Consultor Comercial B2B",
+    "Ejecutivo de Cuentas Senior"
+  ],
+  "comercial_n": 27,
+  "comercial_salario_promedio_usd": 7734.44,
+  "costo_hora_comercial": 43.95,
+  "nota": "Salario base mensual sin cargas sociales ni beneficios (supuesto conservador)."
+}

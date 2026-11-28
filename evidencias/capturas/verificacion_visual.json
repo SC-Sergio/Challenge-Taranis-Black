@@ -1,0 +1,162 @@
+{
+  "fecha": "2026-11-27T23:22:03",
+  "navegador": "Microsoft Edge (Playwright)",
+  "resultados": [
+    {
+      "exceptions": 0,
+      "horizontal_overflow": false,
+      "kpi_overlaps": 0,
+      "plotly_charts": 1,
+      "tables": 0,
+      "tiny_text_elements": 0,
+      "h1": "Resumen ejecutivo",
+      "vista": 1,
+      "tamano": "1920x1080",
+      "archivo": "evidencias/capturas/dashboard_1_resumen_1920x1080.png"
+    },
+    {
+      "exceptions": 0,
+      "horizontal_overflow": false,
+      "kpi_overlaps": 0,
+      "plotly_charts": 6,
+      "tables": 1,
+      "tiny_text_elements": 0,
+      "h1": "Análisis financiero",
+      "vista": 2,
+      "tamano": "1920x1080",
+      "archivo": "evidencias/capturas/dashboard_2_financiero_1920x1080.png"
+    },
+    {
+      "exceptions": 0,
+      "horizontal_overflow": false,
+      "kpi_overlaps": 0,
+      "plotly_charts": 5,
+      "tables": 1,
+      "tiny_text_elements": 0,
+      "h1": "Operaciones",
+      "vista": 3,
+      "tamano": "1920x1080",
+      "archivo": "evidencias/capturas/dashboard_3_operaciones_1920x1080.png"
+    },
+    {
+      "exceptions": 0,
+      "horizontal_overflow": false,
+      "kpi_overlaps": 0,
+      "plotly_charts": 0,
+      "tables": 2,
+      "tiny_text_elements": 0,
+      "h1": "Anomalías financieras",
+      "vista": 4,
+      "tamano": "1920x1080",
+      "archivo": "evidencias/capturas/dashboard_4_anomalias_1920x1080.png"
+    },
+    {
+      "exceptions": 0,
+      "horizontal_overflow": false,
+      "kpi_overlaps": 0,
+      "plotly_charts": 2,
+      "tables": 1,
+      "tiny_text_elements": 0,
+      "h1": "Escenarios y proyección del próximo trimestre",
+      "vista": 5,
+      "tamano": "1920x1080",
+      "archivo": "evidencias/capturas/dashboard_5_escenarios_1920x1080.png"
+    },
+    {
+      "exceptions": 0,
+      "horizontal_overflow": false,
+      "kpi_overlaps": 0,
+      "plotly_charts": 1,
+      "tables": 1,
+      "tiny_text_elements": 0,
+      "h1": "Simulador de ROI",
+      "vista": 6,
+      "tamano": "1920x1080",
+      "archivo": "evidencias/capturas/dashboard_6_roi_1920x1080.png"
+    },
+    {
+      "exceptions": 0,
+      "horizontal_overflow": false,
+      "kpi_overlaps": 0,
+      "plotly_charts": 0,
+      "tables": 1,
+      "tiny_text_elements": 0,
+      "h1": "Gobernanza y metodología",
+      "vista": 7,
+      "tamano": "1920x1080",
+      "archivo": "evidencias/capturas/dashboard_7_gobernanza_1920x1080.png"
+    },
+    {
+      "exceptions": 0,
+      "horizontal_overflow": false,
+      "kpi_overlaps": 0,
+      "plotly_charts": 1,
+      "tables": 0,
+      "tiny_text_elements": 0,
+      "h1": "Resumen ejecutivo",
+      "vista": 1,
+      "tamano": "1366x768",
+      "archivo": "evidencias/capturas/dashboard_1_resumen_1366x768.png"
+    },
+    {
+      "exceptions": 0,
+      "horizontal_overflow": false,
+      "kpi_overlaps": 0,
+      "plotly_charts": 2,
+      "tables": 1,
+      "tiny_text_elements": 0,
+      "h1": "Escenarios y proyección del próximo trimestre",
+      "vista": 5,
+      "tamano": "1366x768",
+      "archivo": "evidencias/capturas/dashboard_5_escenarios_1366x768.png"
+    },
+    {
+      "exceptions": 0,
+      "horizontal_overflow": false,
+      "kpi_overlaps": 0,
+      "plotly_charts": 1,
+      "tables": 1,
+      "tiny_text_elements": 0,
+      "h1": "Simulador de ROI",
+      "vista": 6,
+      "tamano": "1366x768",
+      "archivo": "evidencias/capturas/dashboard_6_roi_1366x768.png"
+    },
+    {
+      "exceptions": 0,
+      "horizontal_overflow": false,
+      "kpi_overlaps": 0,
+      "plotly_charts": 1,
+      "tables": 0,
+      "tiny_text_elements": 0,
+      "h1": "Resumen ejecutivo",
+      "vista": 1,
+      "tamano": "movil_390x844",
+      "archivo": "evidencias/capturas/dashboard_1_resumen_movil_390x844.png"
+    },
+    {
+      "exceptions": 0,
+      "horizontal_overflow": false,
+      "kpi_overlaps": 0,
+      "plotly_charts": 2,
+      "tables": 1,
+      "tiny_text_elements": 0,
+      "h1": "Escenarios y proyección del próximo trimestre",
+      "vista": 5,
+      "tamano": "movil_390x844",
+      "archivo": "evidencias/capturas/dashboard_5_escenarios_movil_390x844.png"
+    },
+    {
+      "exceptions": 0,
+      "horizontal_overflow": false,
+      "kpi_overlaps": 0,
+      "plotly_charts": 1,
+      "tables": 1,
+      "tiny_text_elements": 0,
+      "h1": "Simulador de ROI",
+      "vista": 6,
+      "tamano": "movil_390x844",
+      "archivo": "evidencias/capturas/dashboard_6_roi_movil_390x844.png"
+    }
+  ]
+}

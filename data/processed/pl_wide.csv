@@ -1,0 +1,20 @@
+key,fila_excel,etiqueta_original,etiqueta,tipo,T1_ppto,T1_real,T2_ppto,T2_real,T3_ppto,T3_real,T4_ppto,T4_real,anual_ppto,anual_real
+ing_b2b,3,Ingreso Canal B2B Corporativo (70%),Ingresos canal B2B corporativo,ingreso,7500000.0,7750000.0,8000000.0,8200000.0,8900000.0,8600000.0,9600000.0,9050000.0,34000000.0,33600000.0
+ing_d2c,4,Ingreso Canal D2C / E-commerce (30%),Ingresos canal D2C / e-commerce,ingreso,3200000.0,3100000.0,3400000.0,3550000.0,3800000.0,3900000.0,4200000.0,4350000.0,14600000.0,14900000.0
+ing_bruto,5,TOTAL DE INGRESOS BRUTOS,Ingresos brutos totales,subtotal,10700000.0,10850000.0,11400000.0,11750000.0,12700000.0,12500000.0,13800000.0,13400000.0,48600000.0,48500000.0
+impuestos,7,"Impuestos Incidentes (ICMS, PIS, COFINS)","Impuestos sobre ventas (ICMS, PIS, COFINS)",deduccion,-1819000.0,-1844500.0,-1938000.0,-1997500.0,-2159000.0,-2125000.0,-2346000.0,-2278000.0,-8262000.0,-8245000.0
+cancelaciones,8,Cancelaciones y descartes por Retraso Logístico,Cancelaciones y descartes por retraso logístico,deduccion,-120000.0,-195000.0,-130000.0,-240000.0,-150000.0,-380000.0,-160000.0,-420000.0,-560000.0,-1235000.0
+ing_neto,9,INGRESOS OPERATIVOS NETOS,Ingresos operativos netos,subtotal,8761000.0,8810500.0,9332000.0,9512500.0,10391000.0,9995000.0,11294000.0,10702000.0,39778000.0,39020000.0
+cmv_mp,11,"Materia prima, Mesh y Componentes de aluminio",Materia prima y componentes,costo,-3600000.0,-3650000.0,-3850000.0,-3920000.0,-4250000.0,-4380000.0,-4600000.0,-4750000.0,-16300000.0,-16700000.0
+cmv_mo,12,Mano de Obra Fabril y Montaje Directo,Mano de obra fabril y montaje directo,costo,-850000.0,-870000.0,-900000.0,-920000.0,-980000.0,-1020000.0,-1050000.0,-1080000.0,-3780000.0,-3890000.0
+lucro_bruto,13,LUCRO BRUTO OPERACIONAL,Utilidad bruta operacional,subtotal,4311000.0,4290500.0,4582000.0,4672500.0,5161000.0,4595000.0,5644000.0,4872000.0,19698000.0,18430000.0
+gx_comercial,15,Gastos comerciales y ventas (Comisiones y SDRs),Gastos comerciales (comisiones y SDR),gasto,-680000.0,-690000.0,-720000.0,-735000.0,-800000.0,-790000.0,-860000.0,-850000.0,-3060000.0,-3065000.0
+gx_fletes,16,Gastos de Fretes y Logística de Entrega CD,Fletes y logística de entrega (CD),gasto,-520000.0,-680000.0,-560000.0,-790000.0,-620000.0,-1050000.0,-680000.0,-1220000.0,-2380000.0,-3740000.0
+gx_reentregas,17,Reentregas y Multas por Divergencia de Solicitud,Reentregas y multas por divergencia de pedido,gasto,-45000.0,-110000.0,-50000.0,-145000.0,-55000.0,-210000.0,-60000.0,-260000.0,-210000.0,-725000.0
+gx_admin,18,Gastos administrativos y sistemas Legados,Gastos administrativos y sistemas heredados,gasto,-410000.0,-430000.0,-420000.0,-460000.0,-450000.0,-540000.0,-480000.0,-590000.0,-1760000.0,-2020000.0
+gx_pdd,19,Provisión para deudores Duvidosos (Inadimplencia B2B),Provisión para deudores dudosos (morosidad B2B),gasto,-95000.0,-160000.0,-105000.0,-220000.0,-115000.0,-340000.0,-125000.0,-390000.0,-440000.0,-1110000.0
+gx_marketing,20,Marketing Institucional y Generación de Demanda,Marketing institucional y generación de demanda,gasto,-450000.0,-440000.0,-480000.0,-490000.0,-520000.0,-510000.0,-550000.0,-560000.0,-2000000.0,-2000000.0
+ebitda,21,EBITDA (RESULTADO OPERATIVO ANTES DE JUROS/IMP.),EBITDA,subtotal,2111000.0,1780500.0,2247000.0,1832500.0,2601000.0,1155000.0,2889000.0,1002000.0,9848000.0,5770000.0
+gx_financieros,22,Gastos financieros liquidos y intereses,Gastos financieros netos e intereses,financiero,-180000.0,-210000.0,-190000.0,-240000.0,-210000.0,-290000.0,-230000.0,-320000.0,-810000.0,-1060000.0
+ir_csll,23,IRPJ y CSLL Provisionados,IRPJ y CSLL provisionados,impuesto_renta,-656540.0,-533970.0,-699380.0,-541450.0,-812940.0,-294100.0,-904060.0,-231880.0,-3072920.0,-1601400.0
+lucro_liquido,24,LUCRO LÍQUIDO DEL EXERCICIO,Resultado líquido del ejercicio,subtotal,1274460.0,1036530.0,1357620.0,1051050.0,1578060.0,570900.0,1754940.0,450120.0,5965080.0,3108600.0

@@ -1,0 +1,68 @@
+{
+  "generado": "2026-11-27",
+  "fuente": "Kit de datos simulados Taranis Black (ONE AI for Business G11) — empresa ficticia",
+  "controles_verificacion": 205,
+  "controles_ok": 205,
+  "formulas_en_excel": {
+    "Resultados_trimestrales": 0,
+    "Ingresos_por_producto": 0,
+    "Cuellos_de_botella_y_costos": 0
+  },
+  "kpis": {
+    "ing_bruto": {
+      "ppto": 48600000.0,
+      "real": 48500000.0
+    },
+    "ing_b2b": {
+      "ppto": 34000000.0,
+      "real": 33600000.0
+    },
+    "ing_d2c": {
+      "ppto": 14600000.0,
+      "real": 14900000.0
+    },
+    "ing_neto": {
+      "ppto": 39778000.0,
+      "real": 39020000.0
+    },
+    "lucro_bruto": {
+      "ppto": 19698000.0,
+      "real": 18430000.0
+    },
+    "ebitda": {
+      "ppto": 9848000.0,
+      "real": 5770000.0
+    },
+    "lucro_liquido": {
+      "ppto": 5965080.0,
+      "real": 3108600.0
+    },
+    "gx_fletes": {
+      "ppto": -2380000.0,
+      "real": -3740000.0
+    },
+    "gx_reentregas": {
+      "ppto": -210000.0,
+      "real": -725000.0
+    },
+    "gx_pdd": {
+      "ppto": -440000.0,
+      "real": -1110000.0
+    },
+    "cancelaciones": {
+      "ppto": -560000.0,
+      "real": -1235000.0
+    },
+    "gx_admin": {
+      "ppto": -1760000.0,
+      "real": -2020000.0
+    }
+  },
+  "anomalias": {
+    "total": 35,
+    "Crítica": 21,
+    "Alta": 7,
+    "Informativa (favorable)": 5,
+    "Media": 2
+  }
+}
