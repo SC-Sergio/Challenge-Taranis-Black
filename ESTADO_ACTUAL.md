@@ -35,8 +35,8 @@ Entregar el Challenge Taranis Black (ONE AI for Business G11): Ruta 0 completa m
 | 6 Ruta 4 opcional | Completa (se usó Claude Code; no claude.ai ni Live Artifacts) |
 | 7 Dashboard | Completo (7 vistas; capturas reales regeneradas el 28-11-2026) |
 | 8 QA | 97/97 pruebas aprobadas |
-| 9 Evidencias | 18 evidencias; 29 URL únicas (41 hipervínculos) verificadas sin sesión el 28-11-2026 |
-| 10 Informe Google Docs | Completo: documento nativo con el nombre recomendado; conversión revisada (14 páginas, 5 imágenes, 41 enlaces) |
+| 9 Evidencias | 18 evidencias; 28 URL únicas (40 hipervínculos) verificadas sin sesión el 28-11-2026 |
+| 10 Informe Google Docs | Completo: documento nativo con el nombre recomendado; conversión revisada (14 páginas, 5 imágenes, enlaces conservados) |
 | 11 Permisos y verificación | Completa: "Cualquier persona con el enlace · Lector"; abierto sin cookies en modo lector |
 | 12 Continuidad | Completa |
 | 13 Auditoría final | Completa ([docs/qa/auditoria_final.md](docs/qa/auditoria_final.md)) |

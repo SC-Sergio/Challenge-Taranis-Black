@@ -22,8 +22,8 @@ Estados: PENDIENTE · EN PROGRESO · VALIDADO · BLOQUEADO · NO APLICA. Un requ
 | R4-2.2 | Plantilla R4 | Panel o informe generado | Opcional | Dashboard | EV-013, EV-014 | VALIDADO | 7 vistas; pruebas y capturas reales |
 | R4-2.3 | Plantilla R4 | Anomalías identificadas | Opcional | Anomalías | EV-011 | VALIDADO | Criterios y pruebas de materialidad |
 | R4-2.4 | Plantilla R4 | Proyección próximo trimestre en USD con supuestos | Opcional | Proyección | EV-012 | VALIDADO | Segunda implementación coincide |
-| EV-1 | Guía 2.3 / Plantilla | Anexo de evidencias con enlaces accesibles | Obligatorio | Índice de evidencias | evidencias/ | VALIDADO | 29 URL únicas / 41 hipervínculos HTTP 200 sin sesión (28-11-2026) |
-| ENT-1 | Guía pasos 1–3 | Copia propia en Google Docs con nombre recomendado | Obligatorio | Informe Google Docs | URL privada (private/entrega) | VALIDADO | Documento nativo; conversión revisada (14 págs., 5 imágenes, 41 enlaces) |
+| EV-1 | Guía 2.3 / Plantilla | Anexo de evidencias con enlaces accesibles | Obligatorio | Índice de evidencias | evidencias/ | VALIDADO | 28 URL únicas / 40 hipervínculos HTTP 200 sin sesión (28-11-2026) |
+| ENT-1 | Guía pasos 1–3 | Copia propia en Google Docs con nombre recomendado | Obligatorio | Informe Google Docs | URL privada (private/entrega) | VALIDADO | Documento nativo; conversión revisada (14 págs., 5 imágenes, enlaces conservados) |
 | ENT-2 | Guía paso 3 | Acceso "Cualquier persona con el enlace" como Lector, probado sin sesión | Obligatorio | Informe Google Docs | — | VALIDADO | Abierto sin cookies: modo lector, sin edición |
 | ENT-3 | Plantilla | Correo electrónico del estudiante | Obligatorio | Informe | — | VALIDADO | Confirmado por el estudiante (28-11-2026) |
 | ENT-4 | Guía paso 4 | Envío en Alura | Obligatorio | — | — | NO APLICA (lo hace el estudiante) | — |

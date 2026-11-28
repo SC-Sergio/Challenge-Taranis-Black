@@ -64,8 +64,8 @@ La política es una propuesta académica de gobernanza, no una certificación de
 - `pytest`: **97 pruebas, 97 aprobadas, 0 fallidas**. Son las 96 anteriores más una nueva sobre el escenario conservador.
 - Controles de datos: 205/205.
 - Dashboard: las 7 vistas cargan sin excepciones, con gráficos, tablas y controles (10 en ROI y 6 en escenarios). Capturas reales regeneradas en 3 tamaños, sin superposiciones.
-- Enlaces del informe: 29 URL únicas (41 hipervínculos) responden HTTP 200 sin sesión, sin pantallas de inicio de sesión ni 404.
-- Google Docs: el documento nativo se abrió en un navegador sin cookies. Se ve completo, en modo lector y sin superficies editables. La exportación anónima a PDF (14 páginas) conserva las 5 imágenes y los 41 hipervínculos.
+- Enlaces del informe: 28 URL únicas (40 hipervínculos) responden HTTP 200 sin sesión, sin pantallas de inicio de sesión ni 404.
+- Google Docs: el documento nativo se abrió en un navegador sin cookies. Se ve completo, en modo lector y sin superficies editables. La exportación anónima a PDF (14 páginas) conserva las 5 imágenes y todos los hipervínculos.
 
 ## Pendientes que dependen del estudiante
 1. Leer el informe completo y confirmar que puede explicarlo y defenderlo (ver `docs/guia_comprension.md`).
